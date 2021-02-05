@@ -1,0 +1,1 @@
+burası notlarımın bulunduğu bir sayfadır
